@@ -13,13 +13,10 @@ Mình là Trần Hoàng Long, sinh viên Công nghệ Thông tin tại Đại h�
 <a href="https://github.com/trhlow/human-docs">
   <img align="center" src="cards/human-docs.svg" alt="human-docs" />
 </a>
-<a href="https://github.com/trhlow/cambridge-exam-prep">
-  <img align="center" src="cards/cambridge-exam-prep.svg" alt="cambridge-exam-prep" />
-</a>
-
 <a href="https://github.com/trhlow/TraVinh-Shelter">
   <img align="center" src="cards/TraVinh-Shelter.svg" alt="TraVinh-Shelter" />
 </a>
+
 <a href="https://github.com/trhlow/TVU-Event-Ticket">
   <img align="center" src="cards/TVU-Event-Ticket.svg" alt="TVU-Event-Ticket" />
 </a>
